@@ -1,0 +1,1 @@
+Static export ready. Build with `npm run export` and upload `out/` to your host.
